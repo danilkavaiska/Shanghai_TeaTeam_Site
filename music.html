@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shanghai_TeaTeam — Музыка</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .music-page {
+    background: #000000;
+    border: 1px solid var(--line);
+    padding: 20px;
+    margin-top: 12px;
+  }
+
+  .divider {
+    height: 42px;
+    margin: 24px 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: normal;
+    font-size: 16px;
+    background-image: url("image/mbk00c.GIF");
+    background-repeat: repeat-x;
+    background-position: center;
+    background-size: auto 100%;
+    color: #a7e0c5;
+    padding: 0 12px;
+  }
+
+  .divider.red {
+    background-image: url("image/mbk00r.GIF");
+    color: #f0ecc0;
+  }
+
+  .divider.thin {
+    font-size: 14px;
+    height: 28px;
+  }
+
+  .extra-links {
+    text-align: center;
+    margin: 10px 0 6px;
+    font-size: 14px;
+  }
+  .extra-links a {
+    color: var(--link);
+    margin: 0 8px;
+  }
+
+  .latest-update {
+    text-align: center;
+    font-size: 13px;
+    color: var(--link);
+    margin: 6px 0 18px;
+  }
+  .latest-update a {
+    color: var(--link-visited);
+  }
+
+  .track-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .track-row {
+    display: grid;
+    grid-template-columns: 28px 95px 340px 1fr 70px;
+    align-items: center;
+    gap: 8px;
+    padding: 3px 4px;
+    font-size: 14px;
+    color: #e6e2b4;
+  }
+
+  .track-row:hover {
+    background: #0a0a14;
+  }
+
+  .track-date {
+    color: #e6e2b4;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .track-title a {
+    color: #f0ecc0;
+    text-decoration: underline;
+  }
+  .track-title a:visited {
+    color: var(--link-visited);
+  }
+
+  .track-desc {
+    color: #a7e0c5;
+    font-size: 13px;
+  }
+
+  .track-badge img {
+    height: 20px;
+    width: auto;
+    display: block;
+  }
+
+  .play {
+    width: 16px;
+    height: 16px;
+    padding: 0;
+    border: 0;
+    cursor: pointer;
+    background: url("image/play00.GIF") center / contain no-repeat transparent;
+    margin-right: 6px;
+  }
+  .play:hover,
+  .play:focus-visible {
+    filter: brightness(1.4);
+  }
+  .play.on {
+    filter: sepia(1) saturate(4) hue-rotate(-10deg) brightness(1.2);
+  }
+
+  .music-footer-links {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+  }
+
+  @media (max-width: 820px) {
+    .track-row {
+      grid-template-columns: 24px 1fr;
+      row-gap: 4px;
+      padding: 6px 4px;
+    }
+    .track-date, .track-desc, .track-badge {
+      grid-column: 2;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="banner-header">
+    <img src="image/banner.gif" alt="Иллюзорная чайная Восточной страны — Shanghai_TeaTeam" width="950" height="250">
+  </header>
+
+  <div class="music-page">
+    <h2>Music ～ Музыка</h2>
+
+    <div class="divider thin">
+      ☆ В процессе работы ☆
+    </div>
+
+    <p class="extra-links">
+      <a href="https://www.youtube.com/@4._22_.i7">YouTube</a>
+    </p>
+    <p class="latest-update">
+      Latest update: 2026/12/23 - Создан музыкальный раздел и добавлены треки из альбома 過去の鏡 ～ Paradise of Past Memories
+    </p>
+
+    <div class="divider red">
+      ☆ 過去の鏡 ～ Paradise of Past Memories ☆
+    </div>
+
+    <div class="track-list">
+
+      <div class="track-row">
+        <button class="play" data-src="audio/01.%20蓬莱%20過去の夢.mp3" aria-label="Play"></button>
+        <span class="track-date">2026/12/23</span>
+        <span class="track-title"><a href="audio/01.%20蓬莱%20過去の夢.mp3" download>【 蓬莱 過去の夢 】</a></span>
+        <span class="track-desc">Первый трек</span>
+        <span class="track-badge"><img src="image/sd90.png" alt="SD-90"></span>
+      </div>
+
+      <div class="track-row">
+        <button class="play" data-src="audio/02.%20甘い梅の花～My%20dear,%20dear%20spring.mp3" aria-label="Play"></button>
+        <span class="track-date">2026/12/23</span>
+        <span class="track-title"><a href="audio/02.%20甘い梅の花～My%20dear,%20dear%20spring.mp3" download>【 甘い梅の花～My dear, dear spring 】</a></span>
+        <span class="track-desc">Второй трек</span>
+        <span class="track-badge"><img src="image/sd90.png" alt="SD-90"></span>
+      </div>
+
+      <div class="track-row">
+        <button class="play" data-src="audio/03.%20昔の上海のアリス.mp3" aria-label="Play"></button>
+        <span class="track-date">2026/12/23</span>
+        <span class="track-title"><a href="audio/03.%20昔の上海のアリス.mp3" download>【 昔の上海のアリス 】</a></span>
+        <span class="track-desc">Третий трек</span>
+        <span class="track-badge"><img src="image/sd90.png" alt="SD-90"></span>
+      </div>
+
+      <div class="track-row">
+        <button class="play" data-src="audio/04.%20Magical%20and%20Hopeless.mp3" aria-label="Play"></button>
+        <span class="track-date">2026/12/23</span>
+        <span class="track-title"><a href="audio/04.%20Magical%20and%20Hopeless.mp3" download>【 Magical and Hopeless 】</a></span>
+        <span class="track-desc">Четвёртый трек</span>
+        <span class="track-badge"><img src="image/sd90.png" alt="SD-90"></span>
+      </div>
+
+      <div class="track-row">
+        <button class="play" data-src="audio/05.%20人形が作った道～Reversed%20Clock.mp3" aria-label="Play"></button>
+        <span class="track-date">2026/12/23</span>
+        <span class="track-title"><a href="audio/05.%20人形が作った道～Reversed%20Clock.mp3" download>【 人形が作った道～Reversed Clock 】</a></span>
+        <span class="track-desc">Пятый трек</span>
+        <span class="track-badge"><img src="image/sd90.png" alt="SD-90"></span>
+      </div>
+
+      <div class="track-row">
+        <button class="play" data-src="audio/06.%20レベラントパペット～%20Filled%20Vassel.mp3" aria-label="Play"></button>
+        <span class="track-date">2026/12/23</span>
+        <span class="track-title"><a href="audio/06.%20レベラントパペット～%20Filled%20Vassel.mp3" download>【 レベラントパペット～ Filled Vassel 】</a></span>
+        <span class="track-desc">Шестой трек</span>
+        <span class="track-badge"><img src="image/sd90.png" alt="SD-90"></span>
+      </div>
+
+      <div class="track-row">
+        <button class="play" data-src="audio/07.%20楽園の夢.mp3" aria-label="Play"></button>
+        <span class="track-date">2026/12/23</span>
+        <span class="track-title"><a href="audio/07.%20楽園の夢.mp3" download>【 楽園の夢 】</a></span>
+        <span class="track-desc">Седьмой трек</span>
+        <span class="track-badge"><img src="image/sd90.png" alt="SD-90"></span>
+      </div>
+
+    </div>
+
+    <div class="divider thin">
+      ☆ Обратная связь и предложения ☆
+    </div>
+
+    <p class="music-footer-links">
+      <a href="https://t.me/Shanghai_TeaTeam"> Telegram - Shanghai_TeaTeam</a><br>
+	  <a href="https://www.youtube.com/@4._22_.i7">YouTube - 4._22_.i</a>
+    </p>
+
+    <a class="back" href="index.html">← На главную</a>
+  </div>
+
+  <footer>
+    Сайт находится в стадии разработки<br>
+    Telegram канал - <a href="https://t.me/Shanghai_TeaTeam">Shanghai_TeaTeam</a><br>
+    YouTube канал - <a href="https://www.youtube.com/@4._22_.i7">4._22_.i</a>
+  </footer>
+
+</div>
+
+<script>
+  var audio = new Audio();
+  var currentButton = null;
+
+  document.querySelectorAll('.play').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var src = btn.getAttribute('data-src');
+
+      if (currentButton === btn && !audio.paused) {
+        audio.pause();
+        currentButton = null;
+        return;
+      }
+
+      if (currentButton) {
+        currentButton.classList.remove('on');
+      }
+
+      audio.src = src;
+      audio.play();
+      btn.classList.add('on');
+      currentButton = btn;
+    });
+  });
+
+  audio.addEventListener('ended', function() {
+    if (currentButton) {
+      currentButton.classList.remove('on');
+      currentButton = null;
+    }
+  });
+</script>
+</body>
+</html>

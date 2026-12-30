@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shanghai_TeaTeam - Рисунки</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .gallery-page {
+    background: #000000;
+    border: 1px solid var(--line);
+    padding: 24px;
+    margin-top: 12px;
+  }
+
+  .gallery-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 20px;
+  }
+
+  .gallery-logo {
+    width: 180px;
+    border: 1px solid var(--line);
+    background: #000;
+    padding: 4px;
+    flex-shrink: 0;
+  }
+  .gallery-logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .gallery-intro {
+    flex: 1;
+    min-width: 260px;
+    color: #a7e0c5;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .gallery-intro p { margin: 0 0 8px; }
+  .gallery-intro .highlight { color: #ffe066; }
+
+  .center-note {
+    text-align: center;
+    color: #a7e0c5;
+    font-size: 13px;
+    margin: 12px 0 24px;
+  }
+
+  /* Разделители-палочки */
+  .gallery-divider {
+    height: 24px;
+    margin: 0;
+    background-image: url("image/mbk00c.GIF");
+    background-repeat: repeat-x;
+    background-position: center;
+    background-size: auto 100%;
+  }
+  .gallery-divider.red {
+    background-image: url("image/mbk00r.GIF");
+  }
+  .gallery-divider.header-bar {
+    height: 36px;
+    margin: 0 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f0ecc0;
+    font-size: 14px;
+  }
+
+  /* Список артов */
+  .art-zigzag {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0 36px;
+  }
+
+  .art-row {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 28px;
+    align-items: center;
+    padding: 20px 0 0 0;
+  }
+
+  /* Явный реверс для чётных рядов */
+  .art-row.reverse {
+    grid-template-columns: 1fr 280px;
+  }
+  .art-row.reverse .art-thumb {
+    order: 2;
+  }
+  .art-row.reverse .art-caption {
+    order: 1;
+    text-align: right;
+  }
+
+  .art-thumb a {
+    display: block;
+    border: 1px solid var(--line);
+    background: #050505;
+    padding: 4px;
+    transition: border-color 0.15s;
+  }
+  .art-thumb a:hover {
+    border-color: var(--link);
+  }
+
+  .art-thumb img {
+    width: 100%;
+    height: auto;
+    max-height: 340px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .art-caption {
+    color: #a7e0c5;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .art-caption .art-date {
+    color: #ffe066;
+    font-size: 12px;
+    margin-bottom: 4px;
+    display: block;
+  }
+
+  .art-caption .art-desc {
+    color: #a7e0c5;
+    font-size: 13px;
+    margin: 0;
+  }
+
+  .back-center {
+    text-align: center;
+    margin-top: 28px;
+  }
+  .back-center a {
+    color: #9999aa;
+    font-size: 13px;
+    text-decoration: none;
+  }
+  .back-center a:hover {
+    color: var(--link);
+    text-decoration: underline;
+  }
+
+  @media (max-width: 820px) {
+    .gallery-header {
+      flex-direction: column;
+      align-items: center;
+    }
+    .art-row,
+    .art-row.reverse {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .art-row.reverse .art-thumb {
+      order: 1;
+    }
+    .art-row.reverse .art-caption {
+      order: 2;
+      text-align: left;
+    }
+    .art-thumb img {
+      max-height: 260px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="banner-header">
+    <img src="image/banner.gif" alt="Иллюзорная чайная Восточной страны — Shanghai_TeaTeam" width="950" height="250">
+  </header>
+
+  <div class="gallery-page">
+
+    <div class="gallery-header">
+      <div class="gallery-logo">
+        <img src="pictures/2023-05-05.jpg" alt="Галерея Shanghai_TeaTeam">
+      </div>
+      <div class="gallery-intro">
+        <p>Здесь представлены авторские работы <span class="highlight">Shanghai_TeaTeam</span>.</p>
+        <p>Новые рисунки расположены сверху, старые - снизу.</p>
+        <p>Все изображения открываются в полном размере при нажатии. Приятного просмотра!</p>
+		<p>Оригинальные размеры доступны по клику на изображение</p>
+      </div>
+    </div>
+
+    <div class="gallery-divider red header-bar">
+      Авторские работы
+    </div>
+
+    <div class="art-zigzag">
+
+      <!-- 1 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2026-12-07.jpg" target="_blank"><img src="pictures/2026-12-07.jpg" alt="2026-12-07"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-12-07</span>
+          <p class="art-desc"> </p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 2 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2026-11-15.jpg" target="_blank"><img src="pictures/2026-11-15.jpg" alt="2026-11-15"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-11-15</span>
+          <p class="art-desc">Артик для @satori_666.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 3 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2026-10-23.jpg" target="_blank"><img src="pictures/2026-10-23.jpg" alt="2026-10-23"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-10-23</span>
+          <p class="art-desc">Арт который планировался </p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 4 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2026-09-17.jpg" target="_blank"><img src="pictures/2026-09-17.jpg" alt="2026-09-17"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-09-17</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 5 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2026-08-19.jpg" target="_blank"><img src="pictures/2026-08-19.jpg" alt="2026-08-19"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-08-19</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 6 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2026-06-28 (1).jpg" target="_blank"><img src="pictures/2026-06-28 (1).jpg" alt="2026-06-28 (1)"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-06-28 (1)</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 7 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2026-06-28.jpg" target="_blank"><img src="pictures/2026-06-28.jpg" alt="2026-06-28"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-06-28</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 8 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2026-06-09.jpg" target="_blank"><img src="pictures/2026-06-09.jpg" alt="2026-06-09"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-06-09</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 9 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2026-03-13.jpg" target="_blank"><img src="pictures/2026-03-13.jpg" alt="2026-03-13"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2026-03-13</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 10 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2025-12-22.jpg" target="_blank"><img src="pictures/2025-12-22.jpg" alt="2025-12-22"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-12-22</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 11 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2025-12-19 (Walking trough Paradise).jpg" target="_blank"><img src="pictures/2025-12-19 (Walking trough Paradise).jpg" alt="2025-12-19"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-12-19</span>
+          <p class="art-desc">Walking trough Paradise — авторский рисунок Shanghai_TeaTeam.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 12 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2025-11-29.jpg" target="_blank"><img src="pictures/2025-11-29.jpg" alt="2025-11-29"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-11-29</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 13 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2025-10-30.jpg" target="_blank"><img src="pictures/2025-10-30.jpg" alt="2025-10-30"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-10-30</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 14 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2025-10-29.jpg" target="_blank"><img src="pictures/2025-10-29.jpg" alt="2025-10-29"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-10-29</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 15 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2025-10-15.jpg" target="_blank"><img src="pictures/2025-10-15.jpg" alt="2025-10-15"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-10-15</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 16 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2025-09-18 (An Ordinary Human in the Lotus Land).jpg" target="_blank"><img src="pictures/2025-09-18 (An Ordinary Human in the Lotus Land).jpg" alt="2025-09-18"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-09-18</span>
+          <p class="art-desc">An Ordinary Human in the Lotus Land — авторский рисунок Shanghai_TeaTeam.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 17 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2025-08-11.jpg" target="_blank"><img src="pictures/2025-08-11.jpg" alt="2025-08-11"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-08-11</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 18 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2025-06-25.jpg" target="_blank"><img src="pictures/2025-06-25.jpg" alt="2025-06-25"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-06-25</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 19 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2025-05-29.jpg" target="_blank"><img src="pictures/2025-05-29.jpg" alt="2025-05-29"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-05-29</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 20 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2025-04-29.jpg" target="_blank"><img src="pictures/2025-04-29.jpg" alt="2025-04-29"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-04-29</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 21 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2025-03-21.jpg" target="_blank"><img src="pictures/2025-03-21.jpg" alt="2025-03-21"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2025-03-21</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 22 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2024-12-17.jpg" target="_blank"><img src="pictures/2024-12-17.jpg" alt="2024-12-17"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2024-12-17</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 23 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2024-12-04.jpg" target="_blank"><img src="pictures/2024-12-04.jpg" alt="2024-12-04"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2024-12-04</span>
+          <p class="art-desc">Авторский рисунок Shanghai_TeaTeam. Нажмите на изображение, чтобы открыть в полном размере.</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 24 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2024-11-22.jpg" target="_blank"><img src="pictures/2024-11-22.jpg" alt="2024-11-22"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2024-11-22</span>
+          <p class="art-desc">Работа по Dolls in Pseudo Paradise. Мой самый любимый альбом по музыке и по истории</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 25 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2024-11-15.jpg" target="_blank"><img src="pictures/2024-11-15 (Houral Illusion of Past).jpg" alt="2024-11-15"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2024-11-15</span>
+          <p class="art-desc">Houral Illusion of Past<br>Случайная девушка которую я решил нарисовать в азиатском стиле.<br>Чем-то смахивает на Рейму ('^^) </p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 26 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2023-07-10.jpg" target="_blank"><img src="pictures/2023-07-10.jpg" alt="2023-07-10"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2023-07-10</span>
+          <p class="art-desc">Моя любимая работа, немного отличается по стилистике чем очень мне нравиться</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 27 (слева) -->
+      <div class="art-row">
+        <div class="art-thumb"><a href="pictures/2023-06-08.jpg" target="_blank"><img src="pictures/2023-06-08.jpg" alt="2023-06-08"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2023-06-08</span>
+          <p class="art-desc">Еще одна работа которая является "начальной" в моем пути ведения канала<br>Тоже выполнена в тюркской тематике</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+      <!-- 28 (справа) -->
+      <div class="art-row reverse">
+        <div class="art-thumb"><a href="pictures/2023-05-05.jpg" target="_blank"><img src="pictures/2023-05-05.jpg" alt="2023-05-05"></a></div>
+        <div class="art-caption">
+          <span class="art-date">2023-05-05</span>
+          <p class="art-desc">Одна из первых работ которые я опубликовал у себя в Telegram канале.<br>Мне очень нравиться сирень и то как она связана с татарской тематикой~</p>
+        </div>
+      </div>
+      <div class="gallery-divider"></div>
+
+    </div>
+
+    <div class="back-center">
+      <a href="index.html">← На главную</a>
+    </div>
+
+  </div>
+
+  <footer>
+    Сайт находится в стадии разработки<br>
+    Telegram канал - <a href="https://t.me/Shanghai_TeaTeam">Shanghai_TeaTeam</a><br>
+    YouTube канал - <a href="https://www.youtube.com/@4._22_.i7">4._22_.i</a>
+  </footer>
+
+</div>
+</body>
+</html>
