@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danilkavaiska.github.io/Shanghai_TeaTeam_Site/sitemap.xml
